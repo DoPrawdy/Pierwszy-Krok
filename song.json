@@ -1,22 +1,65 @@
 {
   "unit": 26667,
   "loops": {
-    "guitar1": [[0, 7, {"end_offset": -200, "volume_modifier": 0}], [10, 12, {"start_offset": 0, "end_offset": -5500, "volume_modifier": 0}]],
-    "vocals": [[0, 12, {"volume_modifier": -1}]],
-    "guitar2": [[1, 7, {"volume_modifier": 0}], [11, 12, {"volume_modifier": 0}]],
-    "cello": [[1, 11, {"start_offset": -1000, "end_offset": 0, "volume_modifier": -10}]],
-    "guitar3": [[3, 4, {"start_offset": -500, "end_offset": -1000, "volume_modifier": 0}], [6, 7, {"start_offset": -500, "end_offset": -1000, "volume_modifier": 0}], [10, 11, {"start_offset": -500, "end_offset": -1000, "volume_modifier": 0}]],
-    "flute": [[2, 3, {"start_offset": -200, "end_offset": -200, "volume_modifier": -8}], [4, 5, {"start_offset": -200, "end_offset": -200, "volume_modifier": -7}], [7, 11, {"start_offset": -200, "end_offset": -200, "volume_modifier": -6}]],
-    "guitar5": [[4, 5, {"volume_modifier": 0}], [9, 10, {"volume_modifier": 0}]],
-    "hats": [[3, 4, {"volume_modifier": 2}]],
-    "guitar4": [[6, 11, {"volume_modifier": 0}]],
-    "solo": [[5, 6, {"volume_modifier": 2}]],
-    "kick": [[10, 11, {"start_offset": -200, "end_offset": -200, "volume_modifier": 0}]],
-    "drums": [[4, 7, {"volume_modifier": 7}]],
-    "drums2": [[7, 10, {"volume_modifier": 7}]],
-    "songlang": [[4, 10, {"volume_modifier": 2}]],
-    "bass": [[2, 6, {"start_offset": 0, "end_offset": 0, "volume_modifier": -6}], [10, 11, {"start_offset": -150, "end_offset": 0, "volume_modifier": -8}]],
-    "bass2": [[6, 10, {"start_offset": -150, "end_offset": 0, "volume_modifier": -5}]],
-    "slide": [[8, 10, {"start_offset": -200, "end_offset": 5000, "volume_modifier": -2}]]
-  }
+    "guitar1": [
+      [0, 7, {"end_offset": -200, "volume_modifier": -7}],
+      [10, 12, {"start_offset": 0, "end_offset": -5500, "volume_modifier": -7}]
+    ],
+    "vocals": [
+      [0, 12, {"volume_modifier": -15}]
+    ],
+    "guitar2": [
+      [1, 7, {"volume_modifier": 2}],
+      [11, 12, {"volume_modifier": 3}]
+    ],
+    "cello": [
+      [1, 11, {"start_offset": -1000, "end_offset": 0, "volume_modifier": -4}]
+    ],
+    "guitar3": [
+      [3, 4, {"start_offset": -500, "end_offset": -1000, "volume_modifier": 4}],
+      [6, 7, {"start_offset": -500, "end_offset": -1000, "volume_modifier": 0}],
+      [10, 11, {"start_offset": -500, "end_offset": -1000, "volume_modifier": 0}]
+    ],
+    "flute": [
+      [2, 3, {"start_offset": -200, "end_offset": -200, "volume_modifier": -8}],
+      [4, 5, {"start_offset": -200, "end_offset": -200, "volume_modifier": -7}],
+      [7, 11, {"start_offset": -200, "end_offset": -200, "volume_modifier": -6}]
+    ],
+    "guitar5": [
+      [4, 5, {"volume_modifier": 12}],
+      [9, 10, {"volume_modifier": 12}]
+    ],
+    "hats": [
+      [3, 4, {"volume_modifier": -1}]
+    ],
+    "guitar4": [
+      [6, 11, {"volume_modifier": 7}]
+    ],
+    "solo": [
+      [5, 6, {"volume_modifier": 2}]
+    ],
+    "kick": [
+      [10, 11, {"start_offset": -200, "end_offset": -200, "volume_modifier": 0}]
+    ],
+    "drums": [
+      [4, 7, {"volume_modifier": -4}]
+    ],
+    "drums2": [
+      [7, 10, {"volume_modifier": -4}]
+    ],
+    "songlang": [
+      [4, 10, {"volume_modifier": 2}]
+    ],
+    "bass": [
+      [2, 6, {"start_offset": 0, "end_offset": 0, "volume_modifier": -8}],
+      [10, 11, {"start_offset": -150, "end_offset": 0, "volume_modifier": -8}]
+    ],
+    "bass2": [
+      [6, 10, {"start_offset": -150, "end_offset": 0, "volume_modifier": -6}]
+    ],
+    "slide": [
+      [8, 10, {"start_offset": -200, "end_offset": 5000, "volume_modifier": 5}]
+    ]
+  },
+  "gain": -2.5
 }
